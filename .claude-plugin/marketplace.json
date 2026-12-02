@@ -8,11 +8,12 @@
     {
       "name": "vibetidy",
       "source": {
-        "source": "github",
-        "repo": "brbousnguar/vibetidy"
+        "source": "git-subdir",
+        "url": "https://github.com/brbousnguar/vibetidy.git",
+        "path": "plugin"
       },
       "description": "A README written from verified repository facts, and an issue check before feature-sized commits.",
-      "homepage": "https://github.com/brbousnguar/vibetidy#use-it-in-claude-code",
+      "homepage": "https://github.com/brbousnguar/vibetidy/tree/main/plugin#readme",
       "license": "MIT",
       "keywords": ["readme", "changelog", "issues", "documentation"]
     }
