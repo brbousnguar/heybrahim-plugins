@@ -1,0 +1,20 @@
+{
+  "name": "heybrahim",
+  "description": "The Claude Code plugins Brahim Bousnguar publishes, in one place.",
+  "owner": {
+    "name": "Brahim Bousnguar"
+  },
+  "plugins": [
+    {
+      "name": "vibetidy",
+      "source": {
+        "source": "github",
+        "repo": "brbousnguar/vibetidy"
+      },
+      "description": "A README written from verified repository facts, and an issue check before feature-sized commits.",
+      "homepage": "https://github.com/brbousnguar/vibetidy#use-it-in-claude-code",
+      "license": "MIT",
+      "keywords": ["readme", "changelog", "issues", "documentation"]
+    }
+  ]
+}
